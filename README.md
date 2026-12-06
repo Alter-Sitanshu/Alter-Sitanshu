@@ -1,53 +1,40 @@
 # 👋 Hi, I'm Sitanshu Mohapatra
 
-🎓 B.Tech student in Electronics & Communication | 💻 Backend Engineer in training  
-🌱 Building scalable APIs and backend systems with Go, FastAPI, Docker & PostgreSQL.
+**Electronics & Communication Engineering Undergraduate | Systems Programming & Backend Engineering**
+
+I'm interested in building software close to the metal as well as the infrastructure that powers modern applications.
+
+I enjoy working with **C++ and systems programming**, exploring networking, operating systems, low-level abstractions, and building tools from scratch. I also work with **Go**, focusing on concurrency, networked applications, and scalable backend systems.
+
+Currently exploring the intersection of systems engineering, networking, and distributed backend infrastructure.
 
 ---
 
-## 🔨 Tech Stack
+## 🛠️ Technologies & Interests
 
-- **Languages**: Go (Golang), Python, SQL, C++
-- **Frameworks**: FastAPI, Chi, Django, Gin
-- **Databases**: PostgreSQL, MySQL
-- **Tools & DevOps**: Docker, Git, REST APIs, WebSockets
-- **Others**: JWT, OAuth2, Linux, CI/CD basics
-
----
-
-## 🚀 Projects
-
-### 📌 Real-Time Collaborative Code Editor (Go)
-- Real-time editor sync with **WebSockets** and **in-room chat**
-- Solved concurrency issues using **Goroutines** and **mutexes**
-- Used **Custom Structs** for pub-sub message handling, PostgreSQL for persistence
-- Dockerized backend, integrated Judge0 API for live code execution
-
-[GitHub Repo](https://github.com/Alter-Sitanshu/CodeEditor)
+- **Languages:** C++, Go, Python, SQL
+- **Systems Programming:** Linux, POSIX sockets, TCP/IP, Networking, Memory Management, Concurrency
+- **Backend Engineering:** Go, Gin, Chi, FastAPI, REST APIs, WebSockets
+- **Databases:** PostgreSQL, MySQL, Redis
+- **Infrastructure:** Docker, Git, Linux, CI/CD
+- **Concepts:** Multithreading, Goroutines, Synchronization, Client-Server Architecture, API Design
 
 ---
 
-### 📌 Hospital Admin Panel (FastAPI)
-- Role-based access system for hospital data management
-- JWT-secured APIs, PostgreSQL-backed models
-- Admin dashboard support with full CRUD APIs
-- Complete User and hospital onboard endpoints, with booking functionality
+## 🔬 What I'm Exploring
+
+- Building low-level networking applications using C++ and POSIX sockets.
+- Understanding operating systems, file descriptors, memory, and process management.
+- Implementing concurrent and network-intensive systems in Go.
+- Building an L7 reverse proxy and programmable API gateway.
+- Exploring protocol design, parsing, and systems-level abstractions.
+
+I prefer understanding how things work internally and building them from first principles rather than treating frameworks as black boxes.
 
 ---
 
-### 📌 Resume Parser Microservice (Go + PDF)
-- Parses PDF resumes and extracts skills, experience, and contact details
-- Uses Go, regex, JSON struct mapping, and file stream parsing
+## 📫 Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/sitamo](https://linkedin.com/in/sitamo)
 
 ---
-
-## 📫 Let’s Connect
-
-- 💼 [LinkedIn](https://linkedin.com/in/sitamo)
-- 🧑‍💻 [GitHub](https://github.com/Alter-Sitanshu)
-- 📧 sitanshumohapatra5@gmail.com
-
----
-
-> 🔍 Currently looking for **Summer 2026 Backend Engineering Internships**  
-Let’s build something impactful together!
